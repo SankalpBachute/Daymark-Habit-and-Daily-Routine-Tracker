@@ -1,4 +1,4 @@
-# Daymark Desktop 2.0
+# Daymark a habit and daily routine tracker
 React 18 + Vite. All graphics are CSS or inline SVG. No remote APIs, fonts, images or accounts.
 
 ## Windows 11
